@@ -30,6 +30,8 @@ O Dishub reúne suas contas em uma interface de abas. Alterne entre perfis sem e
 | **Não Perturbe** | Pause notificações visuais e sons de avisos, incluindo mensagens e chamadas recebidas. |
 | **Plataforma por conta** | Escolha entre Desktop, Web, Mobile ou Console para a identificação da conexão. |
 | **Aparência** | Temas, transições de cor, tamanho de texto, abas expandidas, compactas ou somente avatares. |
+| **Relatórios por conta** | Compare pedidos de amizade enviados, aceitos e ainda pendentes por dia, últimos 7 dias, período personalizado ou todo o histórico acompanhado. |
+| **Caixa de entrada** | Veja os pedidos aceitos, a conta e o horário de detecção, e abra a conversa diretamente. |
 | **Monitoramento** | Acompanhe RAM e CPU no início e suspenda contas manualmente quando desejar. |
 | **Atualizações automáticas** | O download ocorre em segundo plano. Quando estiver pronto, clique em Atualizar para instalar e reiniciar. |
 
@@ -41,7 +43,7 @@ O Dishub reúne suas contas em uma interface de abas. Alterne entre perfis sem e
 4. Use o botão direito nas abas e pastas para organizar seu espaço.
 5. Explore o guia inicial e ajuste a aparência e as notificações em **Configurações**.
 
-Os arquivos `latest.yml` e `.blockmap` são utilizados pelo atualizador; você não precisa baixá-los manualmente. A versão portátil deixou de ser distribuída.
+Os arquivos `latest.yml` e `.blockmap` são utilizados pelo atualizador; você não precisa baixá-los manualmente.
 
 ## Ferramentas, do seu jeito
 
@@ -49,9 +51,11 @@ O autenticador gera códigos localmente usando o relógio do computador. Mantenh
 
 A identificação de plataforma altera a identificação da conexão, sem adicionar recursos exclusivos de outro dispositivo. A integração Vencord reúne recursos compatíveis com a versão web do Discord.
 
-## Distribuição e créditos
+## Seu histórico, no seu computador
 
-Este repositório contém a apresentação do aplicativo, o instalador e os arquivos de atualização. O repositório de desenvolvimento é privado. Os fontes correspondentes e os avisos de licença dos componentes distribuídos acompanham a instalação em `resources/legal`; a licença do Vencord acompanha `resources/vencord`.
+Os relatórios preservam os dados coletados desde o início do acompanhamento. Pedidos anteriores ao monitoramento não recebem uma data de envio inventada. Contas suspensas voltam a ser acompanhadas ao retomar.
+
+## Créditos
 
 **Desenvolvido por h0yx.**
 
