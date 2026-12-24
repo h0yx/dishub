@@ -14,18 +14,22 @@ Alterne entre abas sem sair das outras contas, agrupe perfis em pastas ou abra c
 
 ---
 
-## Novidades da versão 1.1.5
+## Novidades da versão 1.1.6
 
-Quer receber notificações de todas as contas assim que abrir o Dishub? Em **Configurações → Sistema → Inicialização**, ative **Iniciar com todas as contas ativas**. As contas carregam em segundo plano enquanto você continua na tela inicial.
+**Pedidos de amizade por conta**  
+Na barra superior, clique no ícone de pessoa com um sinal de mais, ao lado da lixeira. Você verá quantos pedidos enviou hoje, quantos foram aceitos hoje e quantos dos enviados hoje continuam pendentes. Um aviso visual aparece no quarto envio do dia e desaparece três horas depois.
 
-A Caixa de entrada agora diferencia o horário do aceite do momento em que o Dishub detectou a mudança. [Veja todas as mudanças da versão](https://github.com/h0yx/dishub/releases/tag/v1.1.5).
+**Caixa de entrada aprimorada**  
+Se o horário exato do aceite estiver indisponível, o Dishub mostra o intervalo entre a última vez em que viu o pedido pendente e o momento em que detectou a amizade, quando há dados suficientes.
+
+[Ver todas as mudanças da versão 1.1.6](https://github.com/h0yx/dishub/releases/tag/v1.1.6)
 
 ## Funcionalidades
 
 | Recurso | No dia a dia |
 | --- | --- |
 | **Várias contas** | Sessões separadas, avatares e indicadores de estado para reconhecer cada conta. |
-| **Pastas** | Nome, cor e ordem próprios. Arraste contas para organizar sua barra. |
+| **Pastas** | Organize as contas por nome, cor e ordem. Suspenda, retome ou silencie uma conta sem fechar a lista. |
 | **Janelas independentes** | Desprenda uma aba para acompanhar contas em mais de uma janela. |
 | **Autenticador 2FA** | Salve entradas no computador, consulte códigos em tempo real e clique para copiar. As chaves ficam protegidas pelo Windows. |
 | **Inicialização automática** | Em Configurações → Sistema → Inicialização, escolha se todas as contas devem carregar em segundo plano ao abrir o Dishub. |
@@ -33,7 +37,8 @@ A Caixa de entrada agora diferencia o horário do aceite do momento em que o Dis
 | **Não Perturbe** | Pause notificações visuais e sons de avisos, incluindo mensagens e chamadas recebidas. |
 | **Plataforma por conta** | Escolha entre Desktop, Web, Mobile ou Console para a identificação da conexão. |
 | **Aparência** | Temas, transições de cor, tamanho de texto, abas expandidas, compactas ou somente avatares. |
-| **Relatórios por conta** | Compare pedidos de amizade enviados, aceitos e ainda pendentes por dia, últimos 7 dias, período personalizado ou todo o histórico acompanhado. |
+| **Painel de pedidos** | Consulte os números do dia na aba da conta. Os contadores zeram à meia-noite, no horário do computador. |
+| **Relatórios por conta** | Compare pedidos enviados, aceitos e pendentes no dia, nos últimos 7 dias, em um período personalizado ou em todo o histórico. |
 | **Caixa de entrada** | Veja os pedidos aceitos, a conta e o horário do aceite quando disponível, e abra a conversa diretamente. |
 | **Monitoramento** | Acompanhe RAM e CPU no início e suspenda contas manualmente quando desejar. |
 | **Atualizações automáticas** | O download ocorre em segundo plano. Quando estiver pronto, clique em Atualizar para instalar e reiniciar. |
